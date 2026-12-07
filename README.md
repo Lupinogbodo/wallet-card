@@ -1,5 +1,7 @@
 # Wallet Card
 
+## URL: https://wallet-card-theta.vercel.app/
+
 A printable medical emergency card with a line in a second language, so that people who cannot speak the local language can still get the right help.
 
 Enter allergies, conditions, medications and contacts, choose one of 12 languages, and print a front and back card at true size (105 x 74 mm or bank-card 85.6 x 54 mm). The back carries a translated emergency phrase and a QR code containing the same details as plain text, which any phone camera can display with no app and no network.
